@@ -65,20 +65,20 @@ jobs:
                 symfony:
                     - "~6.4.0"
                     - "~7.4.0"
-                    - "~8.0.0"
+                    - "~8.2.0"
 
                 exclude:
                     # PHP 8.1
                     -   php-version: "8.1"
                         symfony: "~7.4.0"
                     -   php-version: "8.1"
-                        symfony: "~8.0.0"
+                        symfony: "~8.2.0"
                     # PHP 8.2
                     -   php-version: "8.2"
-                        symfony: "~8.0.0"
+                        symfony: "~8.2.0"
                     # PHP 8.3
                     -   php-version: "8.3"
-                        symfony: "~8.0.0"
+                        symfony: "~8.2.0"
 
         steps:
             -   name: "Checkout"
@@ -122,20 +122,20 @@ jobs:
                 symfony:
                     - "~6.4.0"
                     - "~7.4.0"
-                    - "~8.0.0"
+                    - "~8.2.0"
 
                 exclude:
                     # PHP 8.1
                     -   php-version: "8.1"
                         symfony: "~7.4.0"
                     -   php-version: "8.1"
-                        symfony: "~8.0.0"
+                        symfony: "~8.2.0"
                     # PHP 8.2
                     -   php-version: "8.2"
-                        symfony: "~8.0.0"
+                        symfony: "~8.2.0"
                     # PHP 8.3
                     -   php-version: "8.3"
-                        symfony: "~8.0.0"
+                        symfony: "~8.2.0"
 
         steps:
             -   name: "Checkout"
@@ -179,20 +179,20 @@ jobs:
                 symfony:
                     - "~6.4.0"
                     - "~7.4.0"
-                    - "~8.0.0"
+                    - "~8.2.0"
 
                 exclude:
                     # PHP 8.1
                     -   php-version: "8.1"
                         symfony: "~7.4.0"
                     -   php-version: "8.1"
-                        symfony: "~8.0.0"
+                        symfony: "~8.2.0"
                     # PHP 8.2
                     -   php-version: "8.2"
-                        symfony: "~8.0.0"
+                        symfony: "~8.2.0"
                     # PHP 8.3
                     -   php-version: "8.3"
-                        symfony: "~8.0.0"
+                        symfony: "~8.2.0"
 
         steps:
             -   name: "Checkout"
