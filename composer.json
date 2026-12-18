@@ -19,7 +19,7 @@
     },
     "require-dev": {
         "ergebnis/composer-normalize": "^2.42",
-        "infection/infection": "^0.27.0 || ^0.32.0",
+        "infection/infection": "^0.29.8 || ^0.32.0",
         "jangregor/phpstan-prophecy": "^2.0",
         "matomo/device-detector": "^5.0 || ^6.0",
         "matthiasnoback/symfony-dependency-injection-test": "^5.1 || ^6.3",
